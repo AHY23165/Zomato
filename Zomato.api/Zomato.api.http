@@ -1,0 +1,6 @@
+@Zomato.api_HostAddress = http://localhost:5143
+
+GET {{Zomato.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
